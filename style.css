@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: cursive;
+}
+
+.cabecera-enlaces{
+    /* Fondo */
+    /* background-color: white; */
+    background-color: #FAFAFA;
+
+    /* Borde color plomo en la parte inferior */
+    border-bottom: 1px solid #D6D6D6;
+
+    /* Espacio interno en los cuatro lados */
+    padding: 12px;
+
+    /* Propiedad para poner los elementos en flex (fila) */
+    display: flex;
+
+    /* Propiedad para alinear horizontalmente los grupo que contiene el contenedor (header) */
+    justify-content: space-between;
+
+    /* Propiedad para alinear verticalmente los grupos que contiene el contenedor (header) */
+    align-items: center;
+}
+
+#titulo{
+
+    /* Propiedad para cambiar el tamaño de texto */
+    font-size: 13px;
+    
+    /* Cambiar el grosor del texto con: font-weight */
+    font-weight: 100;
+}
+
+.enlace{
+    color: #000000;
+
+    /* Propiedad para quitar las lineas que trae por defecto el enlace */
+    text-decoration: none;
+
+    font-size: 13px;
+
+    /* Espacio interno de 7px en la parte superior e inferior y 10px en los extremos (derecha e izquierda) */
+    padding: 7px 10px;
+}
